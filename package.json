@@ -1,8 +1,11 @@
 {
-  "name": "mcp-work-history",
+  "name": "@iflow-mcp/mcp-work-history",
   "version": "1.0.0",
   "description": "MCP server for logging AI tool work history",
   "main": "src/index.js",
+  "bin": {
+    "mcp-work-history": "src/index.js"
+  },
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
